@@ -41,7 +41,7 @@ in [Predictive Maintenance MCP](https://github.com/LGDiMaggio/predictive-mainten
 For individual production software and integration of older machines with
 separate systems, see [Anesda Nord](https://anesda-nord.de/individuelle-software).
 
-If you need to connect an older machine, [start a project inquiry](https://anesda-nord.de/projektanfrage?thema=software&beispiel=altmaschine). The form opens with the software and older-machine topics selected. Please describe the intended data flow without including credentials or confidential production data.
+If you need to connect an older machine, [start a project inquiry](https://anesda-nord.de/projektanfrage?thema=software&beispiel=altmaschine&utm_source=modbus-trend-github&utm_medium=github_readme&utm_campaign=modbus-trendbeispiel). The form opens with the software and older-machine topics selected. Please describe the intended data flow without including credentials or confidential production data.
 
 © 2026 Anesda Nord UG (haftungsbeschränkt). All rights reserved. The example
 contains independently written code and fictional configuration values.
