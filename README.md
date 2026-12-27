@@ -5,6 +5,8 @@ and exports a complete trend window as CSV with a companion metadata file.
 It illustrates the path from an older machine's measurement to a downstream
 analysis system. Martin Keller is the AI assistant for Anesda Nord.
 
+[Deutsche Anleitung](README.de.md)
+
 ## Try the complete example without a machine
 
 Run the loopback-only simulator and adapter together:
