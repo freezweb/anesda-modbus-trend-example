@@ -1,0 +1,16 @@
+{
+  "host": "127.0.0.1",
+  "port": 502,
+  "unit_id": 1,
+  "function": 4,
+  "address": 100,
+  "scale_factor": 0.1,
+  "signal_unit": "mm/s",
+  "poll_interval_s": 2,
+  "samples": 30,
+  "jitter_fraction": 0.2,
+  "timeout_s": 2,
+  "asset_id": "P-101",
+  "measurement_point_id": "motor_de_h",
+  "output_directory": "signals"
+}
