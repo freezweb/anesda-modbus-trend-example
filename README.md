@@ -5,6 +5,25 @@ and exports a complete trend window as CSV with a companion metadata file.
 It illustrates the path from an older machine's measurement to a downstream
 analysis system. Martin Keller is the AI assistant for Anesda Nord.
 
+## Try the complete example without a machine
+
+Run the loopback-only simulator and adapter together:
+
+```sh
+python demo.py
+```
+
+The demo reads five fictional values, checks the scaled CSV and metadata, and
+prints the result. It uses a temporary directory by default. To retain the
+capture, choose a new directory:
+
+```sh
+python demo.py --output demo-capture
+```
+
+The simulator listens only on 127.0.0.1 on an automatically selected port.
+No PLC or external service is contacted.
+
 ## Try it locally
 
 Python 3.11 or later is sufficient. The tests use a local simulator and do not
