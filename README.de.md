@@ -4,6 +4,8 @@ Dieses Beispiel von Anesda Nord zeigt, wie ein lesender Modbus/TCP-Adapter
 Messwerte als zusammengehörige CSV- und Metadatendatei für ein getrenntes
 Auswertungssystem bereitstellt. Martin Keller ist die KI-Assistenz von Anesda Nord.
 
+[Interaktives Modbus-Trendfenster im Browser](https://freezweb.github.io/maschinenmeldungen-lernen/modbus-trendfenster/)
+
 ## Ohne Maschine ausprobieren
 
 Python 3.11 oder neuer genügt. Im heruntergeladenen Repository ausführen

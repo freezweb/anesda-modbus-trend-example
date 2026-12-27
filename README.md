@@ -7,6 +7,8 @@ analysis system. Martin Keller is the AI assistant for Anesda Nord.
 
 [Deutsche Anleitung](README.de.md)
 
+[Interactive browser exercise (German)](https://freezweb.github.io/maschinenmeldungen-lernen/modbus-trendfenster/)
+
 ## Try the complete example without a machine
 
 Run the loopback-only simulator and adapter together:
